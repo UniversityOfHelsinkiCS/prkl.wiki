@@ -13,3 +13,8 @@
 - Feature toimii.
 - Featurelle on tehty omat testit ja kaikki testit menevät läpi.
 - Koodi katselmoitu.
+
+## MVP
+- Opettaja voi määritellä kurssin, deadline ja ryhmän koon. 
+- Opiskelija voi kirjautua järjestelmään ja täyttää kalenterin(aikataulut), arvosana toivomuksen. Deadlinen jälkeen näiden vaatimuksen perusteella algoritmi jakaa ryhmät.
+
