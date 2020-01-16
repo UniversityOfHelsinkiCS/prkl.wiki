@@ -12,6 +12,7 @@
 
 - Feature toimii.
 - Featurelle on tehty omat testit ja kaikki testit menevät läpi.
+- Feature on dokumentoitu.
 - Koodi katselmoitu.
 
 ## MVP
