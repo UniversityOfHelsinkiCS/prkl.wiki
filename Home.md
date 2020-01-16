@@ -16,6 +16,13 @@
 - Koodi katselmoitu.
 
 ## MVP
+
 - Opettaja voi määritellä kurssin, deadline ja ryhmän koon. 
 - Opiskelija voi kirjautua järjestelmään ja täyttää kalenterin(aikataulut), arvosana toivomuksen. Deadlinen jälkeen näiden vaatimuksen perusteella algoritmi jakaa ryhmät.
 
+## Tech Stack
+
+- Node 12
+- React 16
+- Postgres 12
+- GraphQL (TypeGraphQL)
