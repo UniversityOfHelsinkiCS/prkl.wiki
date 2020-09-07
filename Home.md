@@ -2,10 +2,12 @@
 
 ## Product Backlog
 
-> **WIP-rajoite: 3**
+Projektin tilaa ja backlogia ylläpidetään [Backlog-boardilla](https://github.com/UniversityOfHelsinkiCS/prkl/projects/1).
 
+- New-sarakkeesseen lisätään uudet, groomausta vaativat featuret.
+- Backlog (DEEP) -sarake pidetään prioriteettijärjestyksessä.
 - Kaikista user storyistä pitää tehdä issue.
-- Backlog-boardin To do -taulu on product backlog (DEEP!).
+- Sprintlog-sarake täytetään uuden sprintin alkaessa.
 - User storyt jaetaan pienempiin tehtäviin käyttämällä Markdownin tickboxeja.
 
 ## Definition of Done
