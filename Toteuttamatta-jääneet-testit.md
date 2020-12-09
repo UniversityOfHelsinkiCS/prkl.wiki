@@ -1,5 +1,9 @@
 Tälle sivulle on kerätty kevään 2020 aikana backlogin _Test_-sarakkeeseen lisätyt issuet. **Bassen** (joonashak) päätöksellä sarakkeen issueille on lyöty label 'old test' ja issuet on arkistoitu. Tarkoitus on tehdä issueiden testejä sitä mukaan, kun niitä tulee koodatessa vastaan esim. bugien muodossa.
 
+_Kommentti: sarake oli kevään tiimin peruja, eikä syksyn tiimille selvinnyt tarkalleen, mitä sarakkeen issueilla oli haettu. Osa oli valmiita featureita, joita ei vain oltu testattu, osa kokonaan toteuttamattomia featureita._
+
+**Huom! Listaa ei ole päivitetty aktiivisesti.**
+
 ## Listaus issueista
 
 * #12 Opiskelijat jaetaan ryhmiin ryhmäkoon perusteella
