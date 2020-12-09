@@ -1,0 +1,41 @@
+# PRKL
+
+Ohjelmistoa on tehty kahden Ohtuprojektin ajan, aloitettu keväällä 2020 ja jatkettu syksyllä 2020. Ohjelmisto on Helsingin yliopiston TOSKA-ryhmän tilaama, ja sitä on jo käytetty yliopiston kursseilla ryhmäjakoihin. Tämän wiki-sivuston on tarkoitus tehdä projektin mahdollisesta jatkokehityksestä seuraavalla Ohtuprojekti-kurssilla mahdollisimman jouhevaa ja kivutonta. Seuraavassa yleiskatsaus siitä, miten projektia on toteutettu. Tulevat ryhmät luonnollisesti toteuttavat projektia parhaaksi katsomillaan tavoilla, eivätkä ota näitä periaatteita annettuina.
+
+## Product Backlog
+
+Projektin tilaa ja backlogia ylläpidetään [Backlog-boardilla](https://github.com/UniversityOfHelsinkiCS/prkl/projects/1).
+
+- New-sarakkeesseen lisätään uudet, groomausta vaativat featuret. Nämä ovat pääasiassa user storyja, mutta voivat olla muitakin, esim. bugikorjauksia tai refaktorointeja tms.
+- Backlog (DEEP) -sarake pidetään prioriteettijärjestyksessä (asiakkaan kanssa).
+- Kaikista user storyistä pitää tehdä Githubin issue.
+- Sprint log -sarake täytetään uuden sprintin alkaessa (lähtökohtaisesti backlog-sarakkeesta, mutta asiakkaan tarpeesta myös new-sarakkeesta).
+- User storyt jaetaan pienempiin tehtäviin käyttämällä Markdownin tickboxeja.
+- Issuet _assignataan_ tiimin jäsenille.
+
+## Definition of Done
+
+- Feature toimii.
+- Featurelle on tehty omat testit ja kaikki testit menevät läpi.
+
+Ensimmäinen ryhmä vaati myös, että koodi on katselmoitu.
+
+## MVP
+
+- Opettaja voi määritellä kurssin, deadlinen ja ryhmän koon. 
+- Opiskelija voi kirjautua järjestelmään ja täyttää kalenterin (aikataulut), arvosana toivomuksen. Deadlinen jälkeen näiden vaatimuksien perusteella algoritmi jakaa ryhmät.
+
+MVP saavutettiin ensimmäisessä iteraatiossa.
+
+## Tech Stack
+
+- Node 12
+- React 16
+- Postgres 12
+- GraphQL (TypeGraphQL)
+
+## Viestintäkanavat
+
+Toinen iteraatio suoritettiin kokonaan etätyöskentelynä korona-rajoituksista johtuen. Tiimi käytti Discordia kaikkeen viestintään. Discord-kanavalle pääsyä voi pyytää ryhmän ohjaajalta tai asiakkaalta. Discord-kanavalta saattaa löytyä syksyn ryhmän jäseniä ja keskustelut yms. materiaalit.
+
+Ensimmäisessä iteraatiossa tiimi käytti Slackia. Slack-kanavalle pääsyä voi pyytää niin ikään ryhmän ohjaajalta tai asiakkaalta. Slackista voi löytää kevään ryhmän jäseniä ja keskusteluja, sekä muita TOSKA-ryhmän jäseniä.
