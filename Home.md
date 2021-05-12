@@ -35,6 +35,12 @@ MVP saavutettiin ensimmäisessä iteraatiossa.
 - GraphQL (TypeGraphQL)
 - Apollo Client
 
+## Material UI
+
+Projekti vaihtoi kolmannessa iteraatiossa UI frameworkin Semanticista Materialiin. Materialin komponenttien tyylitys on toteutettu pääosin erillisillä importatuilla tyylitiedostoilla kansiosta /client/styles. Jotkut tiedostot kuitenkin käyttävät omia sisäisiä useStyles-metodeitaan ilman omia erillisiä tyylitiedostojaan. Jos Materialin dropdownien kanssa ilmenee päänvaivaa, suosittelee kolmas iteraatio tarkastelemaan tiedoston CourseList.js sisäistä Dropdown-muuttujaa.
+
+[Linkki Materialin dokumentaatioon](https://material-ui.com/)
+
 ## Viestintäkanavat 
 
 Ensimmäisessä iteraatiossa tiimi käytti Slackia. Slack-kanavalle pääsyä voi pyytää niin ikään ryhmän ohjaajalta tai asiakkaalta. Slackista voi löytää kevään ryhmän jäseniä ja keskusteluja, sekä muita TOSKA-ryhmän jäseniä.
