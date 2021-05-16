@@ -41,6 +41,12 @@ Projekti vaihtoi kolmannessa iteraatiossa UI frameworkin Semanticista Materialii
 
 [Linkki Materialin dokumentaatioon](https://material-ui.com/)
 
+## Apollo Client
+
+Projektissa alettiin siirtää kaikkea frontendin tilaa (state) Apollo Clientillä hallittavaksi. Apollo Client soveltuu sellaisen tilan säilömiseen, jota tarvitaan useammassa komponentissa. Apollo Clientin käyttö on tapauskohtaista. Tilaa voi lukea ja muokata joko GraphQL-kyselyillä, tai kirjaston omilla muuttujatyypeillä. Komponentin sisäinen tila, jota ei tarvita missään muualla, kannattaa silti luultavasti toteuttaa Reactin `useState`-hookilla. Osaa tilasta säilytetään vielä `react-hookstore`:ssa, joka tulisi deprekoida. ([#286](https://github.com/UniversityOfHelsinkiCS/prkl/issues/286))
+
+[Linkki Apollo Clientin dokumentaatioon](https://www.apollographql.com/docs/react/)
+
 ## Viestintäkanavat 
 
 Ensimmäisessä iteraatiossa tiimi käytti Slackia. Slack-kanavalle pääsyä voi pyytää niin ikään ryhmän ohjaajalta tai asiakkaalta. Slackista voi löytää kevään ryhmän jäseniä ja keskusteluja, sekä muita TOSKA-ryhmän jäseniä.
