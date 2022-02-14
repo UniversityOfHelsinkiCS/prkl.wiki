@@ -54,3 +54,55 @@ Ensimmäisessä iteraatiossa tiimi käytti Slackia. Slack-kanavalle pääsyä vo
 Toinen iteraatio suoritettiin kokonaan etätyöskentelynä korona-rajoituksista johtuen. Tiimi käytti Discordia kaikkeen viestintään. Discord-kanavalle pääsyä voi pyytää ryhmän ohjaajalta tai asiakkaalta. Discord-kanavalta saattaa löytyä syksyn ryhmän jäseniä ja keskustelut yms. materiaalit.
 
 Kolmas iteraatio jatkoi korona-rajoituksien vuoksi etätyöskentelyä. Viestintään käytettiin toisen ryhmän luomaa Discord-kanavaa, jonne kolmannelle iteraatiolle luotiin oma alikanavansa.
+
+
+
+# Tiimi 2022 päivitystä (työn alla)
+
+# Yhteiset käytännöt
+
+## Product backlog
+
+Projektin tilaa ja backlogia ylläpidetään [Backlog-boardilla](https://github.com/UniversityOfHelsinkiCS/prkl/projects/1).
+
+- Kevät 2022-sarakkeesseen (ylimmäksi) lisätään uudet featuret. Nämä ovat pääasiassa user storyja, mutta voivat olla muitakin, esim. bugikorjauksia tai refaktorointeja tms. Uudet issuet voivat olla keskeneräisiä.
+- Uudet issuet merkitään labelilla New, jotta product owner / asiakas huomaa sen. 
+- Kaikista user storyistä pitää tehdä Githubin issue.
+- User storyt jaetaan pienempiin tehtäviin käyttämällä Markdownin tickboxeja.
+- Backlog (DEEP) -sarake pidetään prioriteettijärjestyksessä. Prioriteetin päättää asiakas / product owner. 
+- Tiimi siirtää Backlog (DEEP) sarakkeesta ylimmän issuen työn alle eli sarakkeeseen In progress kiinnittäen huomiota, että työn alla ei ole liian monta issueta. 
+- Issuet voidaan tiimin jäsenten toimesta täsmentää tai jakaa myös ollessaan työn alla.
+- Issuet _assignataan_ tiimin jäsenille.(maksimimäärä asioita työn alla per henkilö?)
+
+## Storyjen seuranta. 
+- Google sheetiin kirjataan ylös seuraavat päivämäärät: siirto backlogiin, ottaminen työn alle, feature tuotannossa. 
+- Jos työn alla oleva issue jaeteen kahdeksi, uuden osa-issuen aloituspäiviksi kirjataan alkuperäisen issuen päivämäärät. (ok?)
+
+## Product backlogin groomaus
+- DEEP: Detailed Appropriately, Estimates, Emergent, Prioritized
+- INVEST: Independent, Negotiable, Valuable, Estimable, Small, Testable 
+- Kolmenlaisia issueita: Userstory, bug ja refaktorointi. (?) Label
+- Estimointi: Small, medium, large, epic. Label (?)
+- Userstorylle määritellään hyväksymiskriteerit.
+- Tiimin jäsenet voivat 
+
+## Definition of done
+
+- Feature toimii.
+- Featurelle on tehty omat testit ja kaikki testit menevät läpi.
+- Koodi on katselmoitu
+
+Definition of Done mukainen feature esitellään Asiakkaalle, jonka jälkeen se viedään tuotantoon. Tuotantoonvientipäivä kirjataan Google Sheetiin. 
+
+## Tiimin aikataulut
+- Viikon tapaamiset pyritään sopimaan edellisellä viikolla. Tapaamisten vakioaika yleensä klo 12 (muutetaan tarpeen mukaan). 
+- Yhteinen Google Sheets kalenteri. 
+
+## Tapaamiset
+- Daily palaverit pidetään lyhyinä, tavoite alle 15 minuuttia. 
+- Muut tapaamiset pyritään myös pitämään kohtuullisen lyhyinä, tavoite enintään 60 minuuttia. 
+- Lyhyet 15 min tapaamiset pideteen Discordissa ja pidemmät Zoomissa. 
+
+## Coding conventions
+
+
