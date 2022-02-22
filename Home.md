@@ -72,25 +72,25 @@ Projektin tilaa ja backlogia ylläpidetään [Backlog-boardilla](https://github.
 - Backlog (DEEP) -sarake pidetään prioriteettijärjestyksessä. Prioriteetin päättää asiakas / product owner. 
 - Tiimi siirtää Backlog (DEEP) sarakkeesta ylimmän issuen työn alle eli sarakkeeseen In progress kiinnittäen huomiota, että työn alla ei ole liian monta issueta. 
 - Issuet voidaan tiimin jäsenten toimesta täsmentää tai jakaa myös ollessaan työn alla.
-- Issuet _assignataan_ tiimin jäsenille.(maksimimäärä asioita työn alla per henkilö?)
+- Issuet _assignataan_ tiimin jäsenille.
 
 ## Storyjen seuranta. 
 - Google sheetiin kirjataan ylös seuraavat päivämäärät: siirto backlogiin, ottaminen työn alle, feature tuotannossa. 
-- Jos työn alla oleva issue jaeteen kahdeksi, uuden osa-issuen aloituspäiviksi kirjataan alkuperäisen issuen päivämäärät. (ok?)
+- Jos työn alla oleva issue jaeteen kahdeksi, uuden osa-issuen aloituspäiviksi kirjataan alkuperäisen issuen päivämäärät.
 
 ## Product backlogin groomaus
 - DEEP: Detailed Appropriately, Estimates, Emergent, Prioritized
 - INVEST: Independent, Negotiable, Valuable, Estimable, Small, Testable 
-- Kolmenlaisia issueita: Userstory, bug ja refaktorointi. (?) Label
-- Estimointi: Small, medium, large, epic. Label (?)
+- Estimointi: Small, medium, epic. 
 - Userstorylle määritellään hyväksymiskriteerit.
 
 
 ## Definition of done
 
 - Feature toimii.
-- Featurelle on tehty omat testit ja kaikki testit menevät läpi.
-- Koodi on katselmoitu
+- Featurelle on testit ja kaikki testit menevät läpi.
+- Koodi on katselmoitu pull requestin yhteydessä
+- Product owner on hyväksynyt
 
 Definition of Done mukainen feature esitellään Asiakkaalle, jonka jälkeen se viedään tuotantoon. Tuotantoonvientipäivä kirjataan Google Sheetiin. 
 
@@ -100,9 +100,7 @@ Definition of Done mukainen feature esitellään Asiakkaalle, jonka jälkeen se 
 
 ## Tapaamiset
 - Daily palaverit pidetään lyhyinä, tavoite alle 15 minuuttia. 
+- Dailyssä käydään läpi mitä ollaan tehty ja mitä ollaan tekemässä seuraavaksi.
 - Muut tapaamiset pyritään myös pitämään kohtuullisen lyhyinä, tavoite enintään 60 minuuttia. 
 - Lyhyet 15 min tapaamiset pideteen Discordissa ja pidemmät Zoomissa. 
-
-## Coding conventions
-
 
