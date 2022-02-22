@@ -104,3 +104,5 @@ Definition of Done mukainen feature esitellään Asiakkaalle, jonka jälkeen se 
 - Muut tapaamiset pyritään myös pitämään kohtuullisen lyhyinä, tavoite enintään 60 minuuttia. 
 - Lyhyet 15 min tapaamiset pideteen Discordissa ja pidemmät Zoomissa. 
 
+## Discord
+- Mitä teen nyt - 
