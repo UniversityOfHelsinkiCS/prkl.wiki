@@ -1,24 +1,57 @@
 # PRKL - yleistä projektista
 
-Ohjelmistoa on tehty kolmen ohjelmistotuotantoprojekti-kurssin ajan, aloitettu keväällä 2020 ja jatkettu syksyllä 2020 sekä keväällä 2021. Ohjelmisto on Helsingin yliopiston TOSKA-ryhmän tilaama, ja sitä on jo käytetty yliopiston kursseilla ryhmäjakoihin. Tämän wiki-sivuston on tarkoitus tehdä projektin mahdollisesta jatkokehityksestä seuraavalla Ohtuprojekti-kurssilla mahdollisimman jouhevaa ja kivutonta. Seuraavassa yleiskatsaus siitä, miten projektia on toteutettu. Tulevat ryhmät luonnollisesti toteuttavat projektia parhaaksi katsomillaan tavoilla, eivätkä ota näitä periaatteita annettuina.
+Ohjelmistoa on tehty kolmen ohjelmistotuotantoprojekti-kurssin ajan, aloitettu keväällä 2020 ja jatkettu syksyllä 2020, keväällä 2021 sekä keväällä 2022. Ohjelmisto on Helsingin yliopiston TOSKA-ryhmän tilaama, ja sitä on jo käytetty yliopiston kursseilla ryhmäjakoihin. Tämän wiki-sivuston on tarkoitus tehdä projektin mahdollisesta jatkokehityksestä seuraavalla Ohtuprojekti-kurssilla mahdollisimman jouhevaa ja kivutonta. Seuraavassa yleiskatsaus siitä, miten projektia on toteutettu. Tulevat ryhmät luonnollisesti toteuttavat projektia parhaaksi katsomillaan tavoilla, eivätkä ota näitä periaatteita annettuina.
 
-## Product Backlog
+# Yhteiset käytännöt kevät 2022
+
+## Product backlog
 
 Projektin tilaa ja backlogia ylläpidetään [Backlog-boardilla](https://github.com/UniversityOfHelsinkiCS/prkl/projects/1).
 
-- New-sarakkeesseen lisätään uudet, groomausta vaativat featuret. Nämä ovat pääasiassa user storyja, mutta voivat olla muitakin, esim. bugikorjauksia tai refaktorointeja tms.
-- Backlog (DEEP) -sarake pidetään prioriteettijärjestyksessä (asiakkaan kanssa).
+- Kevät 2022-sarakkeesseen (ylimmäksi) lisätään uudet featuret. Nämä ovat pääasiassa user storyja, mutta voivat olla muitakin, esim. bugikorjauksia tai refaktorointeja tms. Uudet issuet voivat olla keskeneräisiä.
+- Uudet issuet merkitään labelilla New, jotta product owner / asiakas huomaa sen. 
 - Kaikista user storyistä pitää tehdä Githubin issue.
-- Sprint log -sarake täytetään uuden sprintin alkaessa (lähtökohtaisesti backlog-sarakkeesta, mutta asiakkaan tarpeesta myös new-sarakkeesta).
 - User storyt jaetaan pienempiin tehtäviin käyttämällä Markdownin tickboxeja.
-- Issuet _assignataan_ tiimin jäsenille.
+- Backlog (DEEP) -sarake pidetään prioriteettijärjestyksessä. Prioriteetin päättää asiakas / product owner. 
+- Tiimi siirtää Backlog (DEEP) sarakkeesta ylimmän issuen työn alle eli sarakkeeseen In progress kiinnittäen huomiota, että työn alla ei ole liian monta issueta. 
+- Issuet voidaan tiimin jäsenten toimesta täsmentää tai jakaa myös ollessaan työn alla.
+- Issuet assignataan tiimin jäsenille.
 
-## Definition of Done
+## Storyjen seuranta. 
+- Google sheetiin kirjataan ylös seuraavat päivämäärät: siirto backlogiin, ottaminen työn alle, feature tuotannossa. 
+- Jos työn alla oleva issue jaeteen kahdeksi, uuden osa-issuen aloituspäiviksi kirjataan alkuperäisen issuen päivämäärät.
+
+## Product backlogin groomaus
+- DEEP: Detailed Appropriately, Estimates, Emergent, Prioritized
+- INVEST: Independent, Negotiable, Valuable, Estimable, Small, Testable 
+- Estimointi: Small, medium, epic. 
+- Userstorylle määritellään hyväksymiskriteerit.
+
+## Definition of done
 
 - Feature toimii.
-- Featurelle on tehty omat testit ja kaikki testit menevät läpi.
+- Featurelle on testit ja kaikki testit menevät läpi.
+- Koodi on katselmoitu pull requestin yhteydessä
+- Product owner on hyväksynyt
 
-Ensimmäinen ryhmä vaati myös, että koodi on katselmoitu.
+Definition of Done mukainen feature esitellään Asiakkaalle, jonka jälkeen se viedään tuotantoon. Tuotantoonvientipäivä kirjataan Google Sheetiin. 
+
+## Tiimin aikataulut
+- Viikon tapaamiset pyritään sopimaan edellisellä viikolla. Tapaamisten vakioaika yleensä klo 12 (muutetaan tarpeen mukaan). 
+- Yhteinen Google Sheets kalenteri. 
+
+## Tapaamiset
+- Daily palaverit pidetään lyhyinä, tavoite alle 15 minuuttia. 
+- Dailyssä käydään läpi mitä ollaan tehty ja mitä ollaan tekemässä seuraavaksi.
+- Muut tapaamiset pyritään myös pitämään kohtuullisen lyhyinä, tavoite enintään 60 minuuttia. 
+- Lyhyet 15 min tapaamiset pideteen Discordissa ja pidemmät Zoomissa. 
+
+## Discord
+- Yhteistyö - parikoodaus - teknistä apua - sovitaan discordissa. 
+- Mitä teen nyt -kanavalla ilmoitetaan jos on toteuttamassa muiden tekemisiin vaikuttavia muutoksia. 
+
+
+
 
 ## MVP
 
@@ -53,56 +86,9 @@ Ensimmäisessä iteraatiossa tiimi käytti Slackia. Slack-kanavalle pääsyä vo
 
 Toinen iteraatio suoritettiin kokonaan etätyöskentelynä korona-rajoituksista johtuen. Tiimi käytti Discordia kaikkeen viestintään. Discord-kanavalle pääsyä voi pyytää ryhmän ohjaajalta tai asiakkaalta. Discord-kanavalta saattaa löytyä syksyn ryhmän jäseniä ja keskustelut yms. materiaalit.
 
-Kolmas iteraatio jatkoi korona-rajoituksien vuoksi etätyöskentelyä. Viestintään käytettiin toisen ryhmän luomaa Discord-kanavaa, jonne kolmannelle iteraatiolle luotiin oma alikanavansa.
+Kolmas iteraatio jatkoi korona-rajoituksien vuoksi etätyöskentelyä. Viestintään käytettiin toisen ryhmän luomaa Discord-kanavaa, jonne kolmannelle iteraatiolle luotiin oma alikanavansa. Kevään 2022 ryhmä jatkoi saman Discord-kanavan käyttöä.
 
 
 
-# Tiimi 2022 päivitystä (työn alla)
-
-# Yhteiset käytännöt
-
-## Product backlog
-
-Projektin tilaa ja backlogia ylläpidetään [Backlog-boardilla](https://github.com/UniversityOfHelsinkiCS/prkl/projects/1).
-
-- Kevät 2022-sarakkeesseen (ylimmäksi) lisätään uudet featuret. Nämä ovat pääasiassa user storyja, mutta voivat olla muitakin, esim. bugikorjauksia tai refaktorointeja tms. Uudet issuet voivat olla keskeneräisiä.
-- Uudet issuet merkitään labelilla New, jotta product owner / asiakas huomaa sen. 
-- Kaikista user storyistä pitää tehdä Githubin issue.
-- User storyt jaetaan pienempiin tehtäviin käyttämällä Markdownin tickboxeja.
-- Backlog (DEEP) -sarake pidetään prioriteettijärjestyksessä. Prioriteetin päättää asiakas / product owner. 
-- Tiimi siirtää Backlog (DEEP) sarakkeesta ylimmän issuen työn alle eli sarakkeeseen In progress kiinnittäen huomiota, että työn alla ei ole liian monta issueta. 
-- Issuet voidaan tiimin jäsenten toimesta täsmentää tai jakaa myös ollessaan työn alla.
-- Issuet _assignataan_ tiimin jäsenille.
-
-## Storyjen seuranta. 
-- Google sheetiin kirjataan ylös seuraavat päivämäärät: siirto backlogiin, ottaminen työn alle, feature tuotannossa. 
-- Jos työn alla oleva issue jaeteen kahdeksi, uuden osa-issuen aloituspäiviksi kirjataan alkuperäisen issuen päivämäärät.
-
-## Product backlogin groomaus
-- DEEP: Detailed Appropriately, Estimates, Emergent, Prioritized
-- INVEST: Independent, Negotiable, Valuable, Estimable, Small, Testable 
-- Estimointi: Small, medium, epic. 
-- Userstorylle määritellään hyväksymiskriteerit.
 
 
-## Definition of done
-
-- Feature toimii.
-- Featurelle on testit ja kaikki testit menevät läpi.
-- Koodi on katselmoitu pull requestin yhteydessä
-- Product owner on hyväksynyt
-
-Definition of Done mukainen feature esitellään Asiakkaalle, jonka jälkeen se viedään tuotantoon. Tuotantoonvientipäivä kirjataan Google Sheetiin. 
-
-## Tiimin aikataulut
-- Viikon tapaamiset pyritään sopimaan edellisellä viikolla. Tapaamisten vakioaika yleensä klo 12 (muutetaan tarpeen mukaan). 
-- Yhteinen Google Sheets kalenteri. 
-
-## Tapaamiset
-- Daily palaverit pidetään lyhyinä, tavoite alle 15 minuuttia. 
-- Dailyssä käydään läpi mitä ollaan tehty ja mitä ollaan tekemässä seuraavaksi.
-- Muut tapaamiset pyritään myös pitämään kohtuullisen lyhyinä, tavoite enintään 60 minuuttia. 
-- Lyhyet 15 min tapaamiset pideteen Discordissa ja pidemmät Zoomissa. 
-
-## Discord
-- Mitä teen nyt - 
