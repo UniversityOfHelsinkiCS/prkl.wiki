@@ -51,15 +51,6 @@ Definition of Done mukainen feature esitellään Asiakkaalle, jonka jälkeen se 
 - Mitä teen nyt -kanavalla ilmoitetaan jos on toteuttamassa muiden tekemisiin vaikuttavia muutoksia. 
 
 
-
-
-## MVP
-
-- Opettaja voi määritellä kurssin, deadlinen ja ryhmän koon. 
-- Opiskelija voi kirjautua järjestelmään ja täyttää kalenterin (aikataulut), arvosana toivomuksen. Deadlinen jälkeen näiden vaatimuksien perusteella algoritmi jakaa ryhmät.
-
-MVP saavutettiin ensimmäisessä iteraatiossa.
-
 ## Tech Stack
 
 - Node 12
