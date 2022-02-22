@@ -84,7 +84,7 @@ Projektin tilaa ja backlogia ylläpidetään [Backlog-boardilla](https://github.
 - Kolmenlaisia issueita: Userstory, bug ja refaktorointi. (?) Label
 - Estimointi: Small, medium, large, epic. Label (?)
 - Userstorylle määritellään hyväksymiskriteerit.
-- Tiimin jäsenet voivat 
+
 
 ## Definition of done
 
