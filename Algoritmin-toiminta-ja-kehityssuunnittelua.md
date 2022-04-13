@@ -28,7 +28,7 @@ Käydään läpi ryhmä kerrallaan
     Opiskelijaparin kysymyspisteiden laskenta:
       Jos jommalla kummalla ei yhtään vastausta palautetaan nolla pistettä
       Kysymyksestä saa yhden pisteen jos on löytyy yksi yhteinen vastaus muuten nolla
-    Palautetaan opiskelijaparin kysymyspisteet (0 tai 1 pistettä per kysymys)
+      Palautetaan opiskelijaparin kysymyspisteet (0 tai 1 pistettä per kysymys)
 
   Palautetaan opiskelijaparin pisteet (tuntipisteet ja kysymyspisteet yhteensä)
 Palautetaan ryhmän yhteenlasketut pisteet (parien pisteet yhteensä)
