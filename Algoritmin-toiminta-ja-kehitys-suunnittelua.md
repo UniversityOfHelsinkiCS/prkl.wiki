@@ -7,7 +7,7 @@ Luodaan sattumanvarainen ryhmäjako, jossa ryhmät mahdollisimman lähellä tavo
 Suoritetaan ryhmäjaon pisteiden lasku
 Toisto 20 * ilmoittautuneiden määrä
   Tehdään uusi ryhmäjako vaihtamalla kahden opiskelijan paikkaa sattumanvaraisesti
-  Suoritetaan ryhmäjaon pisteiden lasku uudelle ryhmujaolle
+  Suoritetaan ryhmäjaon pisteiden lasku uudelle ryhmäjaolle
   Pidetään ryhmäjako, jolla paremmat pisteet  
 Tulostetaan console.log lopullisen ryhmäjaon pisteet
 Palautetaan ryhmäjako
