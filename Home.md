@@ -52,7 +52,6 @@ Definition of Done mukainen feature esitellään Asiakkaalle, jonka jälkeen se 
 
 
 ## Tech Stack
-
 - Node 12
 - React 16
 - Postgres 12
@@ -79,7 +78,14 @@ Toinen iteraatio suoritettiin kokonaan etätyöskentelynä korona-rajoituksista 
 
 Kolmas iteraatio jatkoi korona-rajoituksien vuoksi etätyöskentelyä. Viestintään käytettiin toisen ryhmän luomaa Discord-kanavaa, jonne kolmannelle iteraatiolle luotiin oma alikanavansa. Kevään 2022 ryhmä jatkoi saman Discord-kanavan käyttöä.
 
-
+## Projektin poistaminen ja uudelleen lisääminen omalle koneelle
+- Pysäytä ensin projekti `docker-compose down` ja/tai varmista `docker ps` ettei mikään kontti ole käytössä. 
+- Poista projektikansio `rm prkl -rf`
+- Dockerin tyhjennys `docker system prune -a`. Tämä poistaa myös välimuistin, joten kaikki tarpeellinen joudutaan lataamaan uudestaan.
+- Repon kloonaaminen `git clone git@github.com:UniversityOfHelsinkiCS/prkl.git`.
+- Siirry projektikansioon `cd prkl`.
+- Mene trunk haaraan git `checkout trunk`. Devaaminen tehdään trunk haaraan. 
+- Käynnistä `docker-compose up` (voi kestää noin 8 minuuttia mutta seuraavat kerrat menee nopeasti)
 
 
 
