@@ -84,7 +84,7 @@ Kolmas iteraatio jatkoi korona-rajoituksien vuoksi etätyöskentelyä. Viestint�
 - Dockerin tyhjennys `docker system prune -a`. Tämä poistaa myös välimuistin, joten kaikki tarpeellinen joudutaan lataamaan uudestaan.
 - Repon kloonaaminen `git clone git@github.com:UniversityOfHelsinkiCS/prkl.git`.
 - Siirry projektikansioon `cd prkl`.
-- Mene trunk haaraan git `checkout trunk`. Devaaminen tehdään trunk haaraan. 
+- Mene trunk haaraan `git checkout trunk`. Devaaminen tehdään trunk haaraan. 
 - Käynnistä `docker-compose up` (voi kestää noin 8 minuuttia mutta seuraavat kerrat menee nopeasti)
 
 
